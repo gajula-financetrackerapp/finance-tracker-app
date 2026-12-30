@@ -37,7 +37,7 @@ form?.addEventListener('submit', (event) => {
   ].join('\n');
 
   const mailto =
-    'mailto:gajulaallinonefinancetracker@gmail.com' +
+    `mailto:${form.dataset.contactForm}` +
     `?subject=${encodeURIComponent(`MoneyLit: ${subject}`)}` +
     `&body=${encodeURIComponent(body)}`;
 

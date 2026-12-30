@@ -7,7 +7,7 @@ const dist = path.join(root, 'dist');
 const appAssets = path.resolve(root, '../assets');
 const siteUrl = 'https://moneylit.gaincreations.com';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.gajula.moneylit';
-const supportEmail = 'gajulaallinonefinancetracker@gmail.com';
+const supportEmail = 'moneylit@gaincreations.com';
 
 await rm(dist, { recursive: true, force: true });
 await mkdir(path.join(dist, 'assets'), { recursive: true });
@@ -448,7 +448,7 @@ const contactBody = `
       <p><strong>Email</strong><br><a href="mailto:${supportEmail}">${supportEmail}</a></p>
       <p><strong>Publisher</strong><br>GAIN Creations<br><small>Gajula Alliance for Innovation &amp; NextGen Creations</small></p>
     </aside>
-    <form class="contact-form" data-contact-form>
+    <form class="contact-form" data-contact-form="${supportEmail}">
       <h2>Send an enquiry</h2>
       <div class="notice">Please do not include passwords, payment credentials, full bank details, transaction records or other sensitive financial information.</div>
       <div class="field-grid">
